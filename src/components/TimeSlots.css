@@ -1,0 +1,31 @@
+.slot-box {
+  margin-top: 20px;
+}
+
+.slots {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.slots button {
+  padding: 10px 15px;
+  border: none;
+  background: #ffe5b4;
+  border-radius: 8px;
+}
+
+.slots button:hover {
+  background: #ffd28c;
+}
+
+.active-slot {
+  background: #ff9e9e !important;
+  color: white;
+}
+
+.slots button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

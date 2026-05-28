@@ -1,0 +1,11 @@
+.confirm-card {
+  background: #e7ffe7;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+  border: 1px solid #b8f0b8;
+}
+
+.confirm-card h2 {
+  margin-bottom: 15px;
+}

@@ -1,0 +1,51 @@
+.booking-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.booking-form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  margin-bottom: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.booking-form textarea {
+  min-height: 100px;
+}
+
+.submit-btn {
+  background: #ff8c8c;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background: #ff7474;
+}
+
+@media (max-width: 768px) {
+  .booking-form {
+    padding: 20px;
+  }
+}
